@@ -22,46 +22,6 @@ ecommerce-project/
 
 ## Cómo correr el proyecto
 
-### 1. Backend
-
-```bash
-cd backend
-cp .env.example .env
-# Edita .env con tu MONGO_URI (local o MongoDB Atlas) y un JWT_SECRET
-npm install
-npm run seed   # carga productos y usuarios de ejemplo
-npm run dev    # http://localhost:5000
-```
-
-Usuarios de ejemplo creados por el seed:
-- **Admin**: admin@demo.com / admin123
-- **Usuario**: user@demo.com / user123
-
-### 2. Frontend
-
-```bash
-cd frontend
-cp .env.local.example .env.local
-# Verifica que NEXT_PUBLIC_API_URL apunte a tu backend
-npm install
-npm run dev    # http://localhost:3000
-```
-
-## Subir a GitHub
-
-```bash
-cd ecommerce-project
-git init
-git add .
-git commit -m "Proyecto e-commerce: Next.js + Express + MongoDB"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/aurora-market.git
-git push -u origin main
-```
-
-> Recuerda que `.env` y `.env.local` están en `.gitignore` — no se suben las credenciales.
-
-## Despliegue sugerido
 
 - **Backend**: Render / Railway (con MongoDB Atlas como base de datos)
 - **Frontend**: Vercel (configura `NEXT_PUBLIC_API_URL` apuntando a la URL del backend desplegado)
